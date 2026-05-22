@@ -1,0 +1,56 @@
+[20-May-2026 19:50:30 Asia/Jakarta] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 7.4.33. in /home/ryon4929/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/ryon4929/vendor/composer/autoload_real.php(25): require()
+#1 /home/ryon4929/vendor/autoload.php(22): ComposerAutoloaderInit9c491b8531eec05ba41a11d9276a5749::getLoader()
+#2 /home/ryon4929/public_html/index.php(34): require('/home/ryon4929/...')
+#3 {main}
+  thrown in /home/ryon4929/vendor/composer/platform_check.php on line 22
+[20-May-2026 19:50:30 Asia/Jakarta] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 7.4.33. in /home/ryon4929/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/ryon4929/vendor/composer/autoload_real.php(25): require()
+#1 /home/ryon4929/vendor/autoload.php(22): ComposerAutoloaderInit9c491b8531eec05ba41a11d9276a5749::getLoader()
+#2 /home/ryon4929/public_html/index.php(34): require('/home/ryon4929/...')
+#3 {main}
+  thrown in /home/ryon4929/vendor/composer/platform_check.php on line 22
+[20-May-2026 19:51:02 Asia/Jakarta] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 7.4.33. in /home/ryon4929/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/ryon4929/vendor/composer/autoload_real.php(25): require()
+#1 /home/ryon4929/vendor/autoload.php(22): ComposerAutoloaderInit9c491b8531eec05ba41a11d9276a5749::getLoader()
+#2 /home/ryon4929/public_html/index.php(34): require('/home/ryon4929/...')
+#3 {main}
+  thrown in /home/ryon4929/vendor/composer/platform_check.php on line 22
+[20-May-2026 19:51:21 Asia/Jakarta] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 7.4.33. in /home/ryon4929/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/ryon4929/vendor/composer/autoload_real.php(25): require()
+#1 /home/ryon4929/vendor/autoload.php(22): ComposerAutoloaderInit9c491b8531eec05ba41a11d9276a5749::getLoader()
+#2 /home/ryon4929/public_html/index.php(34): require('/home/ryon4929/...')
+#3 {main}
+  thrown in /home/ryon4929/vendor/composer/platform_check.php on line 22
+[20-May-2026 19:51:58 Asia/Jakarta] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 7.4.33. in /home/ryon4929/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/ryon4929/vendor/composer/autoload_real.php(25): require()
+#1 /home/ryon4929/vendor/autoload.php(22): ComposerAutoloaderInit9c491b8531eec05ba41a11d9276a5749::getLoader()
+#2 /home/ryon4929/public_html/index.php(34): require('/home/ryon4929/...')
+#3 {main}
+  thrown in /home/ryon4929/vendor/composer/platform_check.php on line 22
+[20-May-2026 19:52:38 Asia/Jakarta] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 7.4.33. in /home/ryon4929/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/ryon4929/vendor/composer/autoload_real.php(25): require()
+#1 /home/ryon4929/vendor/autoload.php(22): ComposerAutoloaderInit9c491b8531eec05ba41a11d9276a5749::getLoader()
+#2 /home/ryon4929/public_html/index.php(34): require('/home/ryon4929/...')
+#3 {main}
+  thrown in /home/ryon4929/vendor/composer/platform_check.php on line 22
+[20-May-2026 19:55:36 Asia/Jakarta] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 7.4.33. in /home/ryon4929/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/ryon4929/vendor/composer/autoload_real.php(25): require()
+#1 /home/ryon4929/vendor/autoload.php(22): ComposerAutoloaderInit9c491b8531eec05ba41a11d9276a5749::getLoader()
+#2 /home/ryon4929/public_html/index.php(34): require('/home/ryon4929/...')
+#3 {main}
+  thrown in /home/ryon4929/vendor/composer/platform_check.php on line 22
+[20-May-2026 19:57:22 Asia/Jakarta] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 7.4.33. in /home/ryon4929/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/ryon4929/vendor/composer/autoload_real.php(25): require()
+#1 /home/ryon4929/vendor/autoload.php(22): ComposerAutoloaderInit9c491b8531eec05ba41a11d9276a5749::getLoader()
+#2 /home/ryon4929/public_html/index.php(34): require('/home/ryon4929/...')
+#3 {main}
+  thrown in /home/ryon4929/vendor/composer/platform_check.php on line 22
